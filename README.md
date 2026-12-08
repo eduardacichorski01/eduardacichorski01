@@ -29,7 +29,7 @@
 
 ```yaml
 identificacao:
-  nome: "Eduarda Sichorski"
+  nome: "Eduarda Cichorski"
   usuario: "@eduardacichorski01"
   idade: "16 anos"
   localizacao: "Paraná, Brasil"
