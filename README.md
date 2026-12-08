@@ -1,6 +1,6 @@
 ## Hi there 👋<!-- BANNER DE INICIALIZAÇÃO DO SISTEMA (CAPSULE RENDER) -->
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:00f3ff,100:bc13fe&height=220&section=header&text=EDUARDA%20SICHORSKI&fontSize=50&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=SYSTEM%20ONLINE%20%7C%20FUTURE%20DEVELOPER&descAlignY=58&descSize=18" width="100%" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:00f3ff,100:bc13fe&height=220&section=header&text=EDUARDA%20CICHORSKI&fontSize=50&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=SYSTEM%20ONLINE%20%7C%20FUTURE%20DEVELOPER&descAlignY=58&descSize=18" width="100%" />
 </div>
 
 <!-- TYPING ANIMATION (EFEITO TERMINAL / JARVIS) -->
