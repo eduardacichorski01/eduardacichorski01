@@ -38,7 +38,7 @@ identificacao:
 sobre: >
   Olá! Tenho 16 anos e estou dando meus primeiros passos no universo da programação. 
   Atualmente estou construindo uma base sólida em algoritmos e lógica de programação, 
-  iniciando minha jornada em Java. Minha paixão por criar soluções começou 
+  iniciando minha jornada em C#. Minha paixão por criar soluções começou 
   desenvolvendo jogos educativos no Scratch — como o Recycle Rush, projeto focado 
   em educação ambiental e reciclagem que conquistou o 1º lugar na FENAAH/S 
   (Feira Científica do Núcleo de Atividades de Altas Habilidades/Superdotação do Paraná).
